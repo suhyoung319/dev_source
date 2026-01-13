@@ -1,0 +1,62 @@
+<!-- page04_link.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page04_link.html</title>
+    <style type="text/css">
+        a{
+            text-decoration: none;
+            /* 링크 밑줄 없애기 */
+        }
+    </style>
+</head>
+<body>
+    <h1>링크 -a 태그 (inline 요소)</h1>
+    <a href="http://www.naver.com">네이버</a><br>
+    <a href="http://www.google.com">구글</a><br>
+    <a href="http://www.daum.net" target="_blank">다음</a>
+    <hr color="red">
+    <a href="./page01.html">내가만든 문서-page01.html</a><br>
+    <a href="sample/ex01/test01.html">내가만든 문서 - test01.html</a><br>
+    <a href="/sample/sample.html">내가만든 문서 - sample.html</a><br>
+    <hr color="blueviolet">
+    <a href="test.html"><img src="images/icon1.png" width="32"></a>
+    <br>
+    <!-- 이미지맵 (통이미지 + 이미지맵 연결) -->
+    <img src="images/menu_map.png" usemap="#mymap">
+
+    <!-- 클릭할 영역을 정의하는 맵 -->
+    <map name="mymap">
+        <!-- 사각형(rect) 좌표: 시작점(x,y-left,top) 끝점(x2,y2-right,bottom) -->
+        <area shape="rect" coords="16,16,53,53" href="http://www.naver.com" alt="네이버로 가요">
+        <!-- 원(circle) 좌표: 중심점(centerX,centerY),반지름(radius) -->
+        <area shape="circle" coords="98,32,24" href="http://www.daum.net" alt="다음으로 가요">
+        <!-- 다각형(poly) 좌표: x1,y1, x2,y2 x3,y3,... -->
+        <area shape="poly" coords="156,13,132,50,180,50" href="http://www.google.com" alt="구글로 가요">
+    </map>
+    
+    <hr color="maroon">
+    <p id="ch01">
+        <!-- identity => id
+        id는 식별자이므로 한 페이지 내에서 unique한 값을 가져야함-->
+        <h2>생성형 AI - Chapter01</h2>
+        [<a href="#ch02">chapter 2장으로 이동</a>]<br>
+        어쩌구 저쩌구...<br>
+        어쩌구 저쩌구...<br>
+        어쩌구 저쩌구...<br>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </p>
+    <p id="ch02">
+        <!-- identity => id
+        id는 식별자이므로 한 페이지 내에서 unique한 값을 가져야함-->
+        <h2>생성형 AI - Chapter02</h2>
+        [<a href="#ch01">chapter 1장으로 이동</a>][<a href="#">TOP으로 이동]</a><br>
+        어쩌구 저쩌구...<br>
+        어쩌구 저쩌구...<br>
+        어쩌구 저쩌구...<br>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </p>
+</body>
+</html>

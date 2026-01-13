@@ -1,0 +1,6 @@
+
+{
+  "name": "FlavorKeep",
+  "description": "A digital recipe repository with an 8px grid-based UI, featuring category filtering and interactive cooking checklists.",
+  "requestFramePermissions": []
+}

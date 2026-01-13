@@ -1,0 +1,39 @@
+<!-- page03_img.html -->
+<!-- 배경이미지/중간사이즈이미지 아무거나/
+아이콘 정도 작은 사이즈 이미지 10개 준비해서 
+images안에 넣어두세요-->
+<html>
+    <head>
+        <title>page03_ing.html</title>
+    </head>
+    <body>
+        <h1>이미지 태그 - img (inline요소)</h1>
+        <img src="images/bg1.jpeg" alt="배경이미지 입니다" width="400" height="300">
+        <!-- 상대경로 -->
+        <!-- src 속성 필수
+        alt: 이미지가 안보일 경우 대체할 설명 텍스트
+        width: 폭, height: 높이. 단위를 지정하지 않으면 px이 기본단위-->
+        <img src="./images/cat1.webp" width="400" height="300">
+        <!-- 상대경로 -->
+        <img src="/images/dog1.jpg" width="400" height="300">
+        <!-- 절대경로 -->
+        <hr>
+        <img src="http://127.0.0.1:5500/images/cat2.jpg" width="400" height="300">
+        <!-- 절대경로 -->
+
+        <!-- 
+        상대경로: 현재 실행 중인 파일(html)이 있는 경로를 기준으로
+                이미지파일을 찾는다
+        . : 현재 디렉토리
+        .. : 현재 디렉토리의 한 단계 상위
+        ../../ : 2단계 상위 디렉토리에서 파일을 찾는다 
+        절대경로: 웹서버 루트 디렉토리를 기준으로 경로 잡는 방식
+        / : 웹서버의 루트 디렉토리
+        -->
+        <hr color="red">
+        <figure>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0VPoNbMscPugMd30tCFtMPN31KPZPzdYs2g&s" width="90%"/>
+        <figcaption>귀여운 강아지들</figcaption>
+        </figure>
+    </body>
+</html>

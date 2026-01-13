@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>리듬 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 시작 화면 -->
+    <div class="start-screen" id="start-screen">
+        <h1>리듬 게임</h1>
+        <button class="start-button" id="start-button">Start</button>
+    </div>
+
+    <!-- 게임 화면 -->
+    <div class="game-container" id="game-container" style="display: none;">
+        <div class="game-header">
+            <div class="score">점수: <span id="score">0</span></div>
+            <div class="combo">콤보: <span id="combo">0</span></div>
+        </div>
+        
+        <div class="game-area">
+            <div class="lanes">
+                <div class="lane" data-key="d" data-lane="0">
+                    <div class="lane-key">D</div>
+                    <div class="lane-notes" id="lane-0"></div>
+                </div>
+                <div class="lane" data-key="f" data-lane="1">
+                    <div class="lane-key">F</div>
+                    <div class="lane-notes" id="lane-1"></div>
+                </div>
+                <div class="lane" data-key="j" data-lane="2">
+                    <div class="lane-key">J</div>
+                    <div class="lane-notes" id="lane-2"></div>
+                </div>
+                <div class="lane" data-key="k" data-lane="3">
+                    <div class="lane-key">K</div>
+                    <div class="lane-notes" id="lane-3"></div>
+                </div>
+            </div>
+            <div class="judge-line"></div>
+        </div>
+        
+        <div class="game-footer">
+            <div class="judge-display" id="judge-display"></div>
+        </div>
+    </div>
+
+    <!-- 결과 화면 -->
+    <div class="result-screen" id="result-screen" style="display: none;">
+        <h1>결과</h1>
+        <div class="result-content">
+            <div class="result-item">
+                <span>최종 점수:</span>
+                <span id="final-score">0</span>
+            </div>
+            <div class="result-item">
+                <span>최대 콤보:</span>
+                <span id="max-combo">0</span>
+            </div>
+            <div class="result-item">
+                <span>Perfect:</span>
+                <span id="perfect-count">0</span>
+            </div>
+            <div class="result-item">
+                <span>Good:</span>
+                <span id="good-count">0</span>
+            </div>
+            <div class="result-item">
+                <span>Miss:</span>
+                <span id="miss-count">0</span>
+            </div>
+        </div>
+        <button class="restart-button" id="restart-button">다시 시작</button>
+    </div>
+
+    <!-- 오디오 요소 -->
+    <audio id="audio" preload="auto"></audio>
+    
+    <script src="game.js"></script>
+</body>
+</html>
